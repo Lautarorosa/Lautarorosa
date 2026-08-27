@@ -2,9 +2,7 @@
 
 ### Developer & Security Learner from Uruguay 🇺🇾
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-lautaro--rosa.netlify.app-blue?style=flat-square&logo=netlify)](https://lautaro-rosa.netlify.app/)
 
----
 
 ## 🧠 About Me
 
