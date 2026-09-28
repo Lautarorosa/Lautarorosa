@@ -7,9 +7,7 @@
 ## 🧠 About Me
 
 - 🎓 Studying **Analista en Sistemas** at Instituto BIOS
-- 🔐 Self-taught **developer + security practitioner** — 3 years
-- 🎯 Current focus: **eJPT** (Nov 2026) → OSCP → Purple Team
-- 🤖 Building an AI-powered stock analyzer — MA + RSI + backtesting
+- 🔐 Self-taught **developer + security practitioner** 
 - 🏁 Long-term goal: **Google Project Zero**
 
 ---
