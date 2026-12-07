@@ -1,35 +1,62 @@
-# Hi 👋 I'm Lautaro Rosa
+Hola, soy Lautaro Rosa
 
-### Developer & Security Learner from Uruguay 🇺🇾
+Soy estudiante de Analista en Sistemas en BIOS, en Montevideo, Uruguay.
 
+Estoy construyendo una base sólida en desarrollo, bases de datos, redes y seguridad mediante proyectos prácticos que puedo explicar y seguir mejorando.
 
+En qué estoy trabajando
 
-## 🧠 About Me
+Un sistema de inventario farmacéutico desarrollado con C# y SQL Server.
 
-- 🎓 Studying **Analista en Sistemas** at Instituto BIOS
-- 🔐 Self-taught **developer + security practitioner** 
-- 🏁 Long-term goal: **Google Project Zero**
+Laboratorios de redes con Cisco Packet Tracer y Wireshark.
 
----
+Prácticas de Linux, permisos, SSH y seguridad básica.
 
-## 🛠️ Stack
+Fundamentos de cloud e infraestructura.
 
-Python · FastAPI · PostgreSQL · Redis · Docker · TypeScript · C# · SQL
+Tecnologías que utilizo
 
-Nmap · Burp Suite · Metasploit · Kali Linux
+Programación: C#, .NET y Python.
 
----
+Bases de datos: SQL Server y MySQL.
 
-## 🚀 Projects
+Sistemas y herramientas: Windows, Linux, Docker, Git, GitHub y VS Code.
 
-| Project | Description | Stack |
-|---|---|---|
-| [malwarescope](https://github.com/Lautarorosa/malwarescope) | Static malware analyzer with YARA | Python |
-| [port-scanner-v2](https://github.com/Lautarorosa/port-scanner-v2) | Multithreaded port scanner + CVE detection | Python |
-| [netscope](https://github.com/Lautarorosa/netscope-) | Real-time network scanner | TypeScript |
-| [leto-api](https://github.com/Lautarorosa/leto-api) | eCommerce financial diagnostics API | FastAPI + AI |
-| stock-analyzer *(in progress)* | Stock analyzer — MA + RSI + backtesting | Python |
+Redes: TCP/IP, IPv4, DNS, routing básico y Cisco Packet Tracer.
 
----
+Seguridad: Wireshark, Nmap básico, validación de entradas y mínimo privilegio.
 
-📍 Montevideo, Uruguay
+Proyectos principales
+
+Sistema de Inventario Farmacéutico
+
+Aplicación de consola para gestionar las existencias de insumos médicos. Valida las cantidades ingresadas, comprueba el stock disponible y calcula el saldo después de cada solicitud.
+
+ConectaLibros
+
+Base de datos en SQL Server para administrar autores, editoriales, librerías, libros y solicitudes. Incluye relaciones, restricciones, procedimientos almacenados y transacciones.
+
+Laboratorios de redes y seguridad
+
+Prácticas documentadas de direccionamiento IPv4, configuración de routers, conectividad, captura de tráfico ICMP y ARP, Linux y SSH.
+
+Actualmente aprendiendo
+
+Integración de C# con SQL Server.
+
+Programación orientada a objetos.
+
+Administración de Linux.
+
+Redes y seguridad informática.
+
+Cloud e infraestructura.
+
+Contacto
+
+Montevideo, Uruguay
+
+lautarorosa21@gmail.com
+
+GitHub
+
