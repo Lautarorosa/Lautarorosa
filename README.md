@@ -1,62 +1,46 @@
-Hola, soy Lautaro Rosa
+# Hola, soy Lautaro Rosa
 
-Soy estudiante de Analista en Sistemas en BIOS, en Montevideo, Uruguay.
+Soy estudiante de **Analista en Sistemas en BIOS**, en Montevideo, Uruguay. Desarrollo proyectos para fortalecer mis conocimientos de programación, bases de datos, infraestructura, redes y ciberseguridad.
 
-Estoy construyendo una base sólida en desarrollo, bases de datos, redes y seguridad mediante proyectos prácticos que puedo explicar y seguir mejorando.
+Me interesa comprender cómo se conectan el software, los sistemas y las redes. Mi objetivo es crecer profesionalmente en infraestructura, cloud y seguridad informática.
 
-En qué estoy trabajando
+## Proyectos principales
 
-Un sistema de inventario farmacéutico desarrollado con C# y SQL Server.
+### Sistema de Inventario Farmacéutico
 
-Laboratorios de redes con Cisco Packet Tracer y Wireshark.
+Aplicación de consola desarrollada con **C# y .NET** para gestionar las existencias de cinco insumos médicos. Valida las cantidades ingresadas, comprueba la disponibilidad y calcula el stock restante. El proyecto incluye una base en **SQL Server** para practicar consultas, filtros y operaciones con productos.
 
-Prácticas de Linux, permisos, SSH y seguridad básica.
+### ConectaLibros
 
-Fundamentos de cloud e infraestructura.
+Base de datos relacional desarrollada con **SQL Server** para administrar autores, editoriales, librerías, libros y solicitudes. Incluye claves primarias y foráneas, restricciones, consultas con `JOIN`, procedimientos almacenados y transacciones para registrar solicitudes y actualizar el stock de forma segura.
 
-Tecnologías que utilizo
+### Red empresarial segmentada
 
-Programación: C#, .NET y Python.
+Diseño en **Cisco Packet Tracer** de una infraestructura para las áreas de Administración, Ventas, Operaciones y Soporte. La topología utiliza tres routers, cuatro switches y cuatro subredes IPv4, con configuración de gateways, enlaces seriales y rutas estáticas. Las pruebas incluyen diagnóstico mediante `ping`, revisión de interfaces y tablas de enrutamiento.
 
-Bases de datos: SQL Server y MySQL.
+### Laboratorios de seguridad y Linux
 
-Sistemas y herramientas: Windows, Linux, Docker, Git, GitHub y VS Code.
+Prácticas de administración de Linux, permisos, SSH y reconocimiento básico con **Nmap**. Captura y análisis de tráfico ICMP y ARP con **Wireshark**, acompañados por apuntes e informes técnicos.
 
-Redes: TCP/IP, IPv4, DNS, routing básico y Cisco Packet Tracer.
+## Tecnologías y herramientas
 
-Seguridad: Wireshark, Nmap básico, validación de entradas y mínimo privilegio.
+- **Programación:** C#, .NET y Python.
+- **Bases de datos:** SQL Server y MySQL.
+- **Sistemas:** Windows, Linux y Docker.
+- **Herramientas:** Git, GitHub y Visual Studio Code.
+- **Redes:** TCP/IP, IPv4, DNS, routing y Cisco Packet Tracer.
+- **Seguridad:** Wireshark, Nmap, SSH, validación de entradas y principio de mínimo privilegio.
 
-Proyectos principales
+## Actualmente aprendiendo
 
-Sistema de Inventario Farmacéutico
+- Integración de C# con SQL Server.
+- Programación orientada a objetos.
+- Administración de sistemas Linux.
+- Redes empresariales y seguridad informática.
+- Fundamentos de cloud e infraestructura.
 
-Aplicación de consola para gestionar las existencias de insumos médicos. Valida las cantidades ingresadas, comprueba el stock disponible y calcula el saldo después de cada solicitud.
+## Contacto
 
-ConectaLibros
-
-Base de datos en SQL Server para administrar autores, editoriales, librerías, libros y solicitudes. Incluye relaciones, restricciones, procedimientos almacenados y transacciones.
-
-Laboratorios de redes y seguridad
-
-Prácticas documentadas de direccionamiento IPv4, configuración de routers, conectividad, captura de tráfico ICMP y ARP, Linux y SSH.
-
-Actualmente aprendiendo
-
-Integración de C# con SQL Server.
-
-Programación orientada a objetos.
-
-Administración de Linux.
-
-Redes y seguridad informática.
-
-Cloud e infraestructura.
-
-Contacto
-
-Montevideo, Uruguay
-
-lautarorosa21@gmail.com
-
-GitHub
-
+- Montevideo, Uruguay.
+- [lautarorosa21@gmail.com](mailto:lautarorosa21@gmail.com)
+- [github.com/Lautarorosa](https://github.com/Lautarorosa)
